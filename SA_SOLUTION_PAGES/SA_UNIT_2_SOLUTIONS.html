@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SA_UNIT_2_SOLUTIONS</title><link rel="stylesheet" href="../assets/katex/katex.min.css"><script defer src="../assets/katex/katex.min.js"></script><script defer src="../assets/katex/auto-render.min.js"></script><style>body{font-family:"Segoe UI",Arial,sans-serif;line-height:1.55;color:#172033;max-width:980px;margin:auto;padding:24px}h1{color:#243b53;border-bottom:3px solid #2b6cb0;padding-bottom:8px}h2{color:#1e4e79;margin-top:28px;border-bottom:1px solid #bfd7ea;padding-bottom:5px}.question{background:#edf5fb;border-left:5px solid #2b6cb0;padding:12px;margin:16px 0 8px}.answer{background:#fff;border:1px solid #d8e2e9;padding:12px;margin:0 0 20px}table{border-collapse:collapse;width:100%;margin:10px 0}th{background:#e8f1f8}th,td{border:1px solid #aebcc8;padding:7px 8px;vertical-align:top}a{color:#1d5fa7}.navline{position:sticky;top:0;background:#fff;padding:8px 0;z-index:5}@media(max-width:700px){body{padding:10px;font-size:15px}.question,.answer{padding:9px}table{display:block!important;max-width:100%;overflow-x:auto!important}th,td{min-width:110px}h1{font-size:24px!important}h2{font-size:20px!important}}@media print{body{max-width:none;padding:8mm;font-size:11pt}.navline{display:none}.question,.answer,h2,tr{break-inside:avoid}thead{display:table-header-group}}</style></head><body><p class="navline"><a href="SA_SOLUTION_HUB.html">Solution Hub</a> | <a href="../SA_ENDSEM_COMPLETE_SINGLE_BOOK.pdf">Complete PDF</a></p><h1>Unit II — Random Variables and Probability — Complete Question Answers (Q26–Q50)</h1><div class="question"><h2>Q26</h2><strong>Question:</strong> Define a random variable and distinguish discrete from continuous with examples.</div><div class="answer"><strong>Answer:</strong><p>A random variable assigns a numerical value to an outcome. Discrete:
+   number of heads; continuous: waiting time. Important: countable vs interval.</p></div><div class="question"><h2>Q27</h2><strong>Question:</strong> State the two conditions required for a valid PMF.</div><div class="answer"><strong>Answer:</strong><p>Valid PMF must satisfy $p(x)\ge0$ for every $x$ and
+   $\sum_{\text{all }x}p(x)=1$. Example: $0.2,0.3,0.5$ at three values.</p></div><div class="question"><h2>Q28</h2><strong>Question:</strong> Define a PDF and explain why a density value is not a point probability.</div><div class="answer"><strong>Answer:</strong><p>A PDF is a density: $f(x)\ge0,\int f(x)dx=1$. A PDF value is not a point
+   probability. Example: $P(a&lt;X&lt;b)=\int_a^bf(x)dx$.</p></div><div class="question"><h2>Q29</h2><strong>Question:</strong> Define CDF and state its monotonicity and limiting properties.</div><div class="answer"><strong>Answer:</strong><p>CDF $F(x)=P(X\le x)$. It is non-decreasing, $F(-\infty)=0$,
+   $F(\infty)=1$. Example: $F(x)=x/2$ for $0&lt;x&lt;2$.</p></div><div class="question"><h2>Q30</h2><strong>Question:</strong> Write E(X) and Var(X) for a discrete random variable with symbol meanings.</div><div class="answer"><strong>Answer:</strong><p>Discrete: $E(X)=\sum xp(x)$,
+   $\operatorname{Var}(X)=\sum x^2p(x)-[E(X)]^2$. Symbols are value $x$,
+   probability $p(x)$.</p></div><div class="question"><h2>Q31</h2><strong>Question:</strong> Write E(X) and Var(X) for a continuous random variable.</div><div class="answer"><strong>Answer:</strong><p>Continuous: $E(X)=\int xf(x)dx$,
+   $\operatorname{Var}(X)=\int x^2f(x)dx-[E(X)]^2$.</p></div><div class="question"><h2>Q32</h2><strong>Question:</strong> State the relation between PMF and CDF for a discrete variable.</div><div class="answer"><strong>Answer:</strong><p>Discrete CDF is the cumulative sum:
+   $F(x)=\sum_{t\le x}p(t)$; PMF is the jump: $p(x)=F(x)-F(x^-)$.</p></div><div class="question"><h2>Q33</h2><strong>Question:</strong> State the relation between PDF and CDF for a continuous variable.</div><div class="answer"><strong>Answer:</strong><p>Continuous: $f(x)=F'(x)$, $F(x)=\int_{-\infty}^xf(u)du$.</p></div><div class="question"><h2>Q34</h2><strong>Question:</strong> Explain why P(a&lt;X&lt;b)=F(b)-F(a).</div><div class="answer"><strong>Answer:</strong><p>$F(b)-F(a)=P(X\le b)-P(X\le a)=P(a&lt;X\le b)$; for continuous variables
+   endpoint inclusion does not change probability.</p></div><div class="question"><h2>Q35</h2><strong>Question:</strong> Give one example each of a discrete and a continuous measurement.</div><div class="answer"><strong>Answer:</strong><p>Discrete: number of defective items. Continuous: temperature or time.</p></div><div class="question"><h2>Q36</h2><strong>Question:</strong> Compare PMF, PDF and CDF in a table of domain, operation and probability use.</div><div class="answer"><strong>Answer:</strong><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>Domain</th>
+<th>Operation</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PMF</td>
+<td>discrete</td>
+<td>sum</td>
+<td>exact/cumulative point probabilities</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>continuous</td>
+<td>integral</td>
+<td>interval probabilities</td>
+</tr>
+<tr>
+<td>CDF</td>
+<td>both</td>
+<td>cumulative</td>
+<td>$P(X\le x)$ and interval differences</td>
+</tr>
+</tbody>
+</table></div><div class="question"><h2>Q37</h2><strong>Question:</strong> Check whether p(x)=(x+1)/6 for x=0,1,2 is a valid PMF.</div><div class="answer"><strong>Answer:</strong><p>$p(0)=1/6,p(1)=2/6,p(2)=3/6$, all non-negative and sum $=6/6=1$.
+   Therefore it is valid.</p></div><div class="question"><h2>Q38</h2><strong>Question:</strong> For P(X=x)={0.2,0.5,0.3} at x={1,2,3}, calculate E(X) and Var(X).</div><div class="answer"><strong>Answer:</strong><p>$E(X)=0.2+1+0.9=2.1$.
+   $E(X^2)=0.2+2+2.7=4.9$.
+   $\operatorname{Var}=4.9-(2.1)^2=0.49$.</p></div><div class="question"><h2>Q39</h2><strong>Question:</strong> Explain the normalization process for f(x)=kx on 0&lt;x&lt;2.</div><div class="answer"><strong>Answer:</strong><p>$\int_0^2kx\,dx=k[x^2/2]_0^2=2k=1\Rightarrow k=1/2$.
+   The probability in $[a,b]$ is $\int_a^b(x/2)dx$.</p></div><div class="question"><h2>Q40</h2><strong>Question:</strong> Derive the CDF of a uniform density on (0,1) and sketch its two regions.</div><div class="answer"><strong>Answer:</strong><p>Uniform $f(x)=1$, $0&lt;x&lt;1$.
+   $F(x)=0$ for $x\le0$, $F(x)=x$ for $0&lt;x&lt;1$, $F(x)=1$ for $x\ge1$.</p></div><div class="question"><h2>Q41</h2><strong>Question:</strong> Explain expectation linearity using E(aX+b)=aE(X)+b.</div><div class="answer"><strong>Answer:</strong><p>$E(aX+b)=aE(X)+b$ and $\operatorname{Var}(aX+b)=a^2\operatorname{Var}(X)$.
+   The constant shift cancels from variance.</p></div><div class="question"><h2>Q42</h2><strong>Question:</strong> Calculate P(1&lt;X&lt;3) from a supplied CDF and show the subtraction step.</div><div class="answer"><strong>Answer:</strong><p>Important: use same CDF scale. $P(1&lt;X&lt;3)=F(3)-F(1)$.
+   Subtract $F(1)$ from $F(3)$; without a supplied formula, no numerical value
+   can be calculated.</p></div><div class="question"><h2>Q43</h2><strong>Question:</strong> Draw a discrete PMF stem/table and a continuous PDF curve, labelling probability.</div><div class="answer"><strong>Answer:</strong><p>Discrete PMF: make an $x/p(x)$ table or vertical bars summing to 1.
+   Continuous PDF: draw a non-negative area whose total integral is 1.</p></div><div class="question"><h2>Q44</h2><strong>Question:</strong> Given p(x)=k(x+1) for x=0,1,2, find k, verify the PMF, and calculate E(X) and Var(X) with a full probability table.</div><div class="answer"><strong>Answer:</strong><p>$\sum k(x+1)=k(1+2+3)=6k=1$, so $k=1/6$.
+   Probabilities are $1/6,2/6,3/6$.
+   $E(X)=(1+4+9)/6=14/6=7/3$.
+   $E(X^2)=(1+8+27)/6=36/6=6$.
+   $\operatorname{Var}=6-(7/3)^2=5/9$.
+   Common error: omitting $k$ in the second moment.</p></div><div class="question"><h2>Q45</h2><strong>Question:</strong> For f(x)=kx^2, 0&lt;x&lt;1, find k, derive F(x), calculate P(1/4&lt;X&lt;3/4) and obtain E(X) and Var(X) by integration.</div><div class="answer"><strong>Answer:</strong><p>$\int_0^1kx^2dx=k/3=1\Rightarrow k=3$.
+   $F(x)=x^3$. $P(1/4&lt;X&lt;3/4)=27/64-1/64=26/64=13/32$.
+   $E(X)=3/4,\ E(X^2)=3/5$, $\operatorname{Var}=3/5-9/16=3/80$.
+   Changed limits require recomputing $F(b)-F(a)$.</p></div><div class="question"><h2>Q46</h2><strong>Question:</strong> A CDF is 0 for x&lt;0, x/2 for 0≤x&lt;2 and 1 for x≥2. Derive its PDF, calculate P(0.5&lt;X&lt;1.5), and explain continuity at the endpoints.</div><div class="answer"><strong>Answer:</strong><p>$f(x)=F'(x)=1/2$ for $0&lt;x&lt;2$, and 0 outside.
+   $P(0.5&lt;X&lt;1.5)=F(1.5)-F(0.5)=0.75-0.25=0.50$.
+   $F$ is continuous at 0 and 2, although PDF may jump.</p></div><div class="question"><h2>Q47</h2><strong>Question:</strong> For a PMF on x=0,1,2,3 with probabilities k,2k,3k,4k, find k, E(X), E(X²) and Var(X), showing normalization before moments.</div><div class="answer"><strong>Answer:</strong><p>$k+2k+3k+4k=10k=1\Rightarrow k=0.1$.
+   Probabilities are $0.1,0.2,0.3,0.4$.
+   $E(X)=0.1+0.4+0.9+1.6=3$.
+   $E(X^2)=0.1+0.8+2.7+6.4=10$.
+   $\operatorname{Var}=10-9=1$.</p></div><div class="question"><h2>Q48</h2><strong>Question:</strong> If f(x)=3x² on (0,1), calculate P(X&gt;0.8), E(X), Var(X), and interpret the right-tail probability.</div><div class="answer"><strong>Answer:</strong><p>$P(X&gt;0.8)=1-\int_0^{0.8}3x^2dx=1-0.512=0.488$.
+   $E(X)=\int_0^1x(3x^2)dx=3/4$.
+   $E(X^2)=\int_0^1x^2(3x^2)dx=3/5$.
+   $\operatorname{Var}=3/5-9/16=3/80=0.0375$.</p></div><div class="question"><h2>Q49</h2><strong>Question:</strong> A random variable takes values -1, 0, 1 with probabilities 0.25, 0.5, 0.25. Calculate E(X), Var(X), E(2X+3), and explain symmetry.</div><div class="answer"><strong>Answer:</strong><p>$E(X)=(-1)(0.25)+0+0.25=0$.
+   $E(X^2)=0.25+0+0.25=0.5$, so variance $=0.5$.
+   $E(2X+3)=2(0)+3=3$.
+   Symmetry about zero explains mean zero.</p></div><div class="question"><h2>Q50</h2><strong>Question:</strong> Given F(x)=1-e^{-2x} for x≥0, find the PDF, P(X≤2), P(X&gt;2), mean and variance, identifying the continuous-distribution method used. ## Unit III — Probability distributions and MGF (Q51–Q75)</div><div class="answer"><strong>Answer:</strong><p>$f(x)=F'(x)=2e^{-2x},x\ge0$.
+   $P(X\le2)=1-e^{-4}=0.9817$.
+   $P(X&gt;2)=e^{-4}=0.0183$.
+   Mean $=1/2$, variance $=1/4$. This is an exponential distribution with
+   $\lambda=2$.</p></div><script>document.addEventListener("DOMContentLoaded",()=>{const slash=String.fromCharCode(92);if(typeof renderMathInElement==="function"){renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:slash+"[",right:slash+"]",display:true},{left:slash+"(",right:slash+")",display:false},{left:"$",right:"$",display:false}],ignoredTags:["script","noscript","style","textarea","pre","code"]});}});</script></body></html>

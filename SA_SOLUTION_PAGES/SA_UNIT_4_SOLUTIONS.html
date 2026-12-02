@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SA_UNIT_4_SOLUTIONS</title><link rel="stylesheet" href="../assets/katex/katex.min.css"><script defer src="../assets/katex/katex.min.js"></script><script defer src="../assets/katex/auto-render.min.js"></script><style>body{font-family:"Segoe UI",Arial,sans-serif;line-height:1.55;color:#172033;max-width:980px;margin:auto;padding:24px}h1{color:#243b53;border-bottom:3px solid #2b6cb0;padding-bottom:8px}h2{color:#1e4e79;margin-top:28px;border-bottom:1px solid #bfd7ea;padding-bottom:5px}.question{background:#edf5fb;border-left:5px solid #2b6cb0;padding:12px;margin:16px 0 8px}.answer{background:#fff;border:1px solid #d8e2e9;padding:12px;margin:0 0 20px}table{border-collapse:collapse;width:100%;margin:10px 0}th{background:#e8f1f8}th,td{border:1px solid #aebcc8;padding:7px 8px;vertical-align:top}a{color:#1d5fa7}.navline{position:sticky;top:0;background:#fff;padding:8px 0;z-index:5}@media(max-width:700px){body{padding:10px;font-size:15px}.question,.answer{padding:9px}table{display:block!important;max-width:100%;overflow-x:auto!important}th,td{min-width:110px}h1{font-size:24px!important}h2{font-size:20px!important}}@media print{body{max-width:none;padding:8mm;font-size:11pt}.navline{display:none}.question,.answer,h2,tr{break-inside:avoid}thead{display:table-header-group}}</style></head><body><p class="navline"><a href="SA_SOLUTION_HUB.html">Solution Hub</a> | <a href="../SA_ENDSEM_COMPLETE_SINGLE_BOOK.pdf">Complete PDF</a></p><h1>Unit IV — Curve Fitting, Correlation and Regression — Complete Question Answers (Q76–Q100)</h1><div class="question"><h2>Q76</h2><strong>Question:</strong> State the least-squares principle and the quantity minimized.</div><div class="answer"><strong>Answer:</strong><p>Least squares minimizes $S=\sum(y_i-\hat y_i)^2$. The fitted values are
+   chosen to make residual squared distance minimum.</p></div><div class="question"><h2>Q77</h2><strong>Question:</strong> Write the two normal equations for y=a+bx and define a and b.</div><div class="answer"><strong>Answer:</strong><p>$\sum y=na+b\sum x$, $\sum xy=a\sum x+b\sum x^2$.
+   $a$ is intercept and $b$ is slope.</p></div><div class="question"><h2>Q78</h2><strong>Question:</strong> Write the three normal equations for y=a+bx+cx².</div><div class="answer"><strong>Answer:</strong><p>$\sum y=na+b\sum x+c\sum x^2$,
+   $\sum xy=a\sum x+b\sum x^2+c\sum x^3$,
+   $\sum x^2y=a\sum x^2+b\sum x^3+c\sum x^4$.</p></div><div class="question"><h2>Q79</h2><strong>Question:</strong> Define Pearson correlation and state its range.</div><div class="answer"><strong>Answer:</strong><p>Pearson $r=\sum dx\,dy/\sqrt{\sum dx^2\sum dy^2}$.
+   It lies from $-1$ to $1$; sign is direction, magnitude is strength.</p></div><div class="question"><h2>Q80</h2><strong>Question:</strong> Write Spearman’s rank formula and define d and n.</div><div class="answer"><strong>Answer:</strong><p>$\rho=1-6\sum d^2/[n(n^2-1)]$, where $d=R_X-R_Y$.
+   $n$ is number of paired observations.</p></div><div class="question"><h2>Q81</h2><strong>Question:</strong> Explain why tied ranks are replaced by average ranks.</div><div class="answer"><strong>Answer:</strong><p>Tied ranks receive their average rank, preventing arbitrary ordering.
+   Example: ranks 1 and 2 tied become 1.5 and 1.5.</p></div><div class="question"><h2>Q82</h2><strong>Question:</strong> Define regression and distinguish prediction from association.</div><div class="answer"><strong>Answer:</strong><p>Regression predicts one variable from another; correlation measures association.
+   The Y-on-X line predicts Y and is not interchangeable with X-on-Y.</p></div><div class="question"><h2>Q83</h2><strong>Question:</strong> Write the Y-on-X regression equation and identify its slope.</div><div class="answer"><strong>Answer:</strong><p>$y-\bar y=b_{yx}(x-\bar x)$, $b_{yx}=r\sigma_y/\sigma_x$.
+   $b_{yx}$ is change in Y for one unit change in X.</p></div><div class="question"><h2>Q84</h2><strong>Question:</strong> Write the X-on-Y regression equation and identify its slope.</div><div class="answer"><strong>Answer:</strong><p>$x-\bar x=b_{xy}(y-\bar y)$, $b_{xy}=r\sigma_x/\sigma_y$.</p></div><div class="question"><h2>Q85</h2><strong>Question:</strong> State the relationship $b_{xy}b_{yx}=r^2$ and its use as a check.</div><div class="answer"><strong>Answer:</strong><p>$b_{xy}b_{yx}=r^2$. Both regression coefficients must have the same sign,
+   and their product must lie between 0 and 1.</p></div><div class="question"><h2>Q86</h2><strong>Question:</strong> Compare correlation and regression by purpose, symmetry and units.</div><div class="answer"><strong>Answer:</strong><table>
+<thead>
+<tr>
+<th>Correlation</th>
+<th>Regression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>symmetric association</td>
+<td>directional prediction</td>
+</tr>
+<tr>
+<td>unit-free</td>
+<td>slope has units</td>
+</tr>
+<tr>
+<td>no dependent variable</td>
+<td>identifies Y or X to predict</td>
+</tr>
+</tbody>
+</table></div><div class="question"><h2>Q87</h2><strong>Question:</strong> Explain positive, negative and zero correlation with a mini scatter diagram.</div><div class="answer"><strong>Answer:</strong><p>Positive: points rise left to right. Negative: points fall.
+   Zero: scatter has no linear trend. Example $r\approx0.8, -0.8,0$.</p></div><div class="question"><h2>Q88</h2><strong>Question:</strong> For three points (1,2), (2,4), (3,5), calculate the straight-line sums.</div><div class="answer"><strong>Answer:</strong><p>$\sum x=6,\sum y=11,\sum xy=23,\sum x^2=14,n=3$.</p></div><div class="question"><h2>Q89</h2><strong>Question:</strong> Show how centering x reduces the straight-line normal equations.</div><div class="answer"><strong>Answer:</strong><p>Center $X'=x-\bar x$. Then $\sum X'=0$, so normal equations separate:
+   $\bar y=a+b\bar x$ in effect, and $b=\sum X'Y'/\sum X'^2$.</p></div><div class="question"><h2>Q90</h2><strong>Question:</strong> State the parabola fitting workflow and list every required sum.</div><div class="answer"><strong>Answer:</strong><p>Prepare $x,x^2,x^3,x^4,y,xy,x^2y$, calculate each sum, solve the three normal
+   equations, write $y=a+bx+cx^2$, and substitute the required $x$.</p></div><div class="question"><h2>Q91</h2><strong>Question:</strong> Rank two six-observation lists and explain how one tie is handled.</div><div class="answer"><strong>Answer:</strong><p>Rank X and Y separately. If X scores tie at second and third, assign 2.5 to
+   both and continue at rank 4. Compute $d=R_X-R_Y$.</p></div><div class="question"><h2>Q92</h2><strong>Question:</strong> Given r=0.8, sx=5 and sy=10, calculate both regression coefficients.</div><div class="answer"><strong>Answer:</strong><p>$b_{yx}=0.8(10/5)=1.6$;
+   $b_{xy}=0.8(5/10)=0.4$.</p></div><div class="question"><h2>Q93</h2><strong>Question:</strong> Explain why regression lines pass through (x-bar, y-bar).</div><div class="answer"><strong>Answer:</strong><p>Every least-squares regression line passes through $(\bar x,\bar y)$
+   because the normal equation $\sum(y-a-bx)=0$ gives
+   $\bar y=a+b\bar x$.</p></div><div class="question"><h2>Q94</h2><strong>Question:</strong> Fit y=a+bx to (1,2), (2,3), (3,5), (4,7), show the complete calculation table, equation, prediction at x=5 and slope interpretation.</div><div class="answer"><strong>Answer:</strong><p>$\sum x=10,\sum y=17,\sum xy=51,\sum x^2=30,n=4$.
+   $b=(4(51)-10(17))/(4(30)-100)=34/20=1.7$.
+   $\bar x=2.5,\bar y=4.25$, so $a=4.25-1.7(2.5)=0$.
+   Equation $y=1.7x$. At $x=5,\hat y=8.5$.
+   Slope means a unit increase in X predicts 1.7 units increase in Y.</p></div><div class="question"><h2>Q95</h2><strong>Question:</strong> Fit y=a+bx+cx² to x=-2,-1,0,1,2 and y=5,2,1,2,5, showing the normal equations, solution, fitted curve and residual interpretation.</div><div class="answer"><strong>Answer:</strong><p>Symmetry gives $\sum x=\sum x^3=0,\sum x^2=10,\sum x^4=34$,
+   $\sum y=15,\sum x^2y=44$.
+   Equations are $15=5a+10c$ and $44=10a+34c$.
+   From $a=3-2c$, $44=10(3-2c)+34c=30+14c$, giving $c=1,a=1$.
+   Equation $y=1+x^2$. At $x=-2,-1,0,1,2$, predictions are
+   $5,2,1,2,5$; every residual is zero. Good correction.
+   Residual each observation is zero.</p></div><div class="question"><h2>Q96</h2><strong>Question:</strong> Calculate Pearson r for X=(2,4,5,7,9), Y=(1,3,4,8,10), showing deviation columns, substitution, range check and interpretation.</div><div class="answer"><strong>Answer:</strong><p>$X=(2,4,5,7,9)$, mean $5.4$; $Y=(1,3,4,8,10)$, mean $5.2$.
+   $\sum dxdy=39.6,\sum dx^2=29.2,\sum dy^2=54.8$.
+   $r=39.6/\sqrt{29.2(54.8)}=39.6/40.001=0.990$.
+   Strong positive linear association.</p></div><div class="question"><h2>Q97</h2><strong>Question:</strong> Calculate Spearman rho for rankings X=(1,2,3,4,5,6), Y=(2,1,4,3,6,5), showing d and d² columns and rank-association interpretation.</div><div class="answer"><strong>Answer:</strong><p>With $Y=(2,1,4,3,6,5)$, $d=(-1,1,-1,1,-1,1)$, $\sum d^2=6$.
+   $\rho=1-6(6)/(6(36-1))=1-36/210=0.8286$.
+   Strong positive rank association.</p></div><div class="question"><h2>Q98</h2><strong>Question:</strong> For x-bar=20, y-bar=50, sx=4, sy=10 and r=0.6, write both regression lines and predict Y at X=25 and X at Y=65.</div><div class="answer"><strong>Answer:</strong><p>$b_{yx}=0.6(10/4)=1.5$;
+   $y-50=1.5(x-20)$, so $y=1.5x+20$.
+   $b_{xy}=0.6(4/10)=0.24$;
+   $x-20=0.24(y-50)$, so $x=0.24y+8$.
+   At $x=25,\hat y=57.5$. At $y=65,\hat x=23.6$.</p></div><div class="question"><h2>Q99</h2><strong>Question:</strong> A dataset contains tied scores. Assign average ranks, calculate corrected Spearman correlation, and explain why the no-tie shortcut is unsafe.</div><div class="answer"><strong>Answer:</strong><p>Rank X and Y separately. Replace tied observations by average ranks.
+   Compute new $d=R_X-R_Y$, $\sum d^2$, then
+   $\rho=1-6\sum d^2/[n(n^2-1)]$. When ties are substantial use tied-rank
+   correction; the no-tie formula can still be used as an approximation.</p></div><div class="question"><h2>Q100</h2><strong>Question:</strong> Fit a straight line to monthly advertising and sales data supplied in a table; state the question type, formula choice, all symbols, setup, result, prediction and one changed-data rule. ## Unit V — Hypothesis testing and ANOVA (Q101–Q125)</div><div class="answer"><strong>Answer:</strong><p>Because no advertising-sales table is supplied, the exact equation cannot be
+   stated. The required result is $\hat y=a+bx$, obtained from the sums
+   $n,\sum x,\sum y,\sum xy,\sum x^2$.
+   Substitute $b=(n\sum xy-\sum x\sum y)/(n\sum x^2-(\sum x)^2)$,
+   $a=\bar y-b\bar x$. Predict at the requested $x$.
+   Changed numbers require recomputing the four sums only.</p></div><script>document.addEventListener("DOMContentLoaded",()=>{const slash=String.fromCharCode(92);if(typeof renderMathInElement==="function"){renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:slash+"[",right:slash+"]",display:true},{left:slash+"(",right:slash+")",display:false},{left:"$",right:"$",display:false}],ignoredTags:["script","noscript","style","textarea","pre","code"]});}});</script></body></html>
